@@ -1,4 +1,4 @@
-# 
+# rare SQL Server Management Studio for PC | SQL Server Management Studio for Windows Tool | custom-scripts + reporting-tools offers the most advanced SQL Server Management Studio
 
 
 
